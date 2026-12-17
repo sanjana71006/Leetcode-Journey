@@ -144,6 +144,7 @@
 ## Math
 |  |
 | ------- |
+| [0009-palindrome-number](https://github.com/sanjana71006/Leetcode-Journey/tree/master/0009-palindrome-number) |
 | [0050-powx-n](https://github.com/sanjana71006/Leetcode-Journey/tree/master/0050-powx-n) |
 | [0069-sqrtx](https://github.com/sanjana71006/Leetcode-Journey/tree/master/0069-sqrtx) |
 | [0070-climbing-stairs](https://github.com/sanjana71006/Leetcode-Journey/tree/master/0070-climbing-stairs) |
